@@ -1,0 +1,71 @@
+{
+  "chain": "polygon",
+  "protocol": "uniswap_v3",
+  "base_token": "WMATIC",
+  "quote_token": "USDC",
+  "pool_fee_tier": 500,
+  "pool_address": "0xb6e57ed85c4c9dbfef2a68711e9d6f36c56e0fcb",
+  "data_granularity": "5m",
+  "rsi_timeframe": "5m",
+  "rsi_period": 14,
+  "rsi_lower": 45,
+  "rsi_upper": 55,
+  "flipper_mode": true,
+  "allocation_pct": "0.95",
+  "min_notional_usd": "1",
+  "max_slippage_bps": 30,
+  "max_price_impact_bps": 50,
+  "max_gas_ratio": "0.05",
+  "min_pool_tvl_usd": "0",
+  "position_detection_min_usd": "1",
+  "cooldown_candles": 1,
+  "candle_close_grace_sec": 30,
+  "max_trades_per_day": null,
+  "max_consecutive_failures": 3,
+  "force_action": "",
+  "token_funding": [
+    {
+      "symbol": "WMATIC",
+      "address": "0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270",
+      "chain": "polygon",
+      "amount": "3",
+      "amount_type": "usd"
+    },
+    {
+      "symbol": "USDC",
+      "address": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
+      "chain": "polygon",
+      "amount": "3",
+      "amount_type": "usd"
+    }
+  ],
+  "anvil_funding": {
+    "MATIC": 1000,
+    "WMATIC": 500,
+    "USDC": 25000
+  },
+  "backtest": {
+    "pair": "WMATIC/USDC",
+    "chain": "polygon",
+    "protocol": "uniswap_v3",
+    "pool_fee_tier": 500,
+    "timeframe": "5m",
+    "sweep": {
+      "rsi_period": [7, 14, 21],
+      "rsi_lower": [40, 45, 50],
+      "rsi_upper": [50, 55, 60],
+      "max_slippage_bps": [10, 30, 50]
+    },
+    "metrics": [
+      "total_return_pct",
+      "max_drawdown_pct",
+      "total_trades",
+      "regime_flips",
+      "win_rate",
+      "avg_trade_size_usd",
+      "total_fees_usd",
+      "total_slippage_usd",
+      "final_balances"
+    ]
+  }
+}

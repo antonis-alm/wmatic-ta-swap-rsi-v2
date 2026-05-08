@@ -1,0 +1,10 @@
+[project]
+name = "w_m_a_t_i_c_t_a_swap_r_s_i_v2"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "almanak>=2.15.1rc20",
+]
+
+[tool.almanak.run]
+interval = 60

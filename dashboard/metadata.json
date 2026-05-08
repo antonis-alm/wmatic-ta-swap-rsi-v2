@@ -1,0 +1,5 @@
+{
+  "display_name": "WMATIC TA Swap RSI v2",
+  "description": "RSI-based WMATIC/USDC regime-flip dashboard on Polygon Uniswap V3.",
+  "icon": "📈"
+}
